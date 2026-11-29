@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 038add711a7453f4e8bdd2a9acf6ee33, type: 3}
+  m_Name: Item Boots
+  m_EditorClassIdentifier: Assembly-CSharp::Item_SO
+  _itemID: boots
+  _itemName: "\uC2E0\uBC1C"
+  _icon: {fileID: 21300000, guid: d381782dd488c5b47ac7351a9fa08de3, type: 3}
+  _maxStackSize: 1
+  _itemPrefab: {fileID: 1662905582833297618, guid: 6a82281938b5ac940be378293d2e7d4b, type: 3}

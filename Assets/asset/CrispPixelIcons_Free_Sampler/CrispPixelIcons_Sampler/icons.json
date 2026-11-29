@@ -1,0 +1,212 @@
+[
+ {
+  "name": "sword",
+  "category": "Weapons",
+  "kind": "base"
+ },
+ {
+  "name": "hand_axe",
+  "category": "Weapons",
+  "kind": "base"
+ },
+ {
+  "name": "longbow",
+  "category": "Weapons",
+  "kind": "base"
+ },
+ {
+  "name": "staff_orb",
+  "category": "Weapons",
+  "kind": "base"
+ },
+ {
+  "name": "helmet",
+  "category": "Armour",
+  "kind": "base"
+ },
+ {
+  "name": "chestplate",
+  "category": "Armour",
+  "kind": "base"
+ },
+ {
+  "name": "shield_heater",
+  "category": "Armour",
+  "kind": "base"
+ },
+ {
+  "name": "boots",
+  "category": "Armour",
+  "kind": "base"
+ },
+ {
+  "name": "potion_red",
+  "category": "Potions",
+  "kind": "base"
+ },
+ {
+  "name": "potion_blue",
+  "category": "Potions",
+  "kind": "variant"
+ },
+ {
+  "name": "flask_green",
+  "category": "Potions",
+  "kind": "base"
+ },
+ {
+  "name": "apple",
+  "category": "Food",
+  "kind": "base"
+ },
+ {
+  "name": "drumstick",
+  "category": "Food",
+  "kind": "base"
+ },
+ {
+  "name": "cheese",
+  "category": "Food",
+  "kind": "base"
+ },
+ {
+  "name": "ore_copper",
+  "category": "Materials",
+  "kind": "base"
+ },
+ {
+  "name": "ingot_iron",
+  "category": "Materials",
+  "kind": "base"
+ },
+ {
+  "name": "gem_ruby",
+  "category": "Gems",
+  "kind": "base"
+ },
+ {
+  "name": "diamond",
+  "category": "Gems",
+  "kind": "base"
+ },
+ {
+  "name": "ring_sapphire",
+  "category": "Gems",
+  "kind": "base"
+ },
+ {
+  "name": "pickaxe",
+  "category": "Tools",
+  "kind": "base"
+ },
+ {
+  "name": "torch",
+  "category": "Tools",
+  "kind": "base"
+ },
+ {
+  "name": "key_gold",
+  "category": "Quest",
+  "kind": "base"
+ },
+ {
+  "name": "book_red",
+  "category": "Quest",
+  "kind": "base"
+ },
+ {
+  "name": "scroll_open",
+  "category": "Quest",
+  "kind": "base"
+ },
+ {
+  "name": "map",
+  "category": "Quest",
+  "kind": "base"
+ },
+ {
+  "name": "fireball",
+  "category": "Magic",
+  "kind": "base"
+ },
+ {
+  "name": "lightning_bolt",
+  "category": "Magic",
+  "kind": "base"
+ },
+ {
+  "name": "heal",
+  "category": "Magic",
+  "kind": "base"
+ },
+ {
+  "name": "poisoned",
+  "category": "Status",
+  "kind": "base"
+ },
+ {
+  "name": "asleep",
+  "category": "Status",
+  "kind": "base"
+ },
+ {
+  "name": "coin_gold",
+  "category": "Loot",
+  "kind": "base"
+ },
+ {
+  "name": "chest",
+  "category": "Loot",
+  "kind": "base"
+ },
+ {
+  "name": "money_bag",
+  "category": "Loot",
+  "kind": "base"
+ },
+ {
+  "name": "oak_tree",
+  "category": "Nature",
+  "kind": "base"
+ },
+ {
+  "name": "mushroom_red",
+  "category": "Nature",
+  "kind": "base"
+ },
+ {
+  "name": "carrot",
+  "category": "Nature",
+  "kind": "base"
+ },
+ {
+  "name": "skull",
+  "category": "Monster",
+  "kind": "base"
+ },
+ {
+  "name": "slime",
+  "category": "Monster",
+  "kind": "base"
+ },
+ {
+  "name": "heart",
+  "category": "Interface",
+  "kind": "base"
+ },
+ {
+  "name": "star",
+  "category": "Interface",
+  "kind": "base"
+ },
+ {
+  "name": "check",
+  "category": "Interface",
+  "kind": "base"
+ },
+ {
+  "name": "cross",
+  "category": "Interface",
+  "kind": "base"
+ }
+]
